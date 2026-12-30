@@ -1,0 +1,423 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURORA STUDIO | Creative World</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+background:#090817;
+color:white;
+font-family:Arial,sans-serif;
+}
+
+header{
+padding:25px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#100f25;
+position:sticky;
+top:0;
+z-index:99;
+}
+
+.logo{
+font-size:27px;
+font-weight:bold;
+letter-spacing:3px;
+color:#c9a7ff;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin:12px;
+font-size:14px;
+}
+
+nav a:hover{color:#c9a7ff}
+
+.hero{
+min-height:90vh;
+display:flex;
+align-items:center;
+padding:70px 8%;
+background:
+linear-gradient(90deg,#100c2c 5%,transparent),
+url("https://images.unsplash.com/photo-1534447677768-be436bb09401?w=1800")
+center/cover;
+}
+
+.hero-content{max-width:650px}
+
+.hero h1{
+font-size:clamp(45px,7vw,85px);
+line-height:1.08;
+margin-bottom:25px;
+}
+
+.hero h1 span{color:#d1a7ff}
+
+.hero p{
+font-size:18px;
+line-height:1.8;
+color:#e0d9ed;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:16px 32px;
+background:#a77bff;
+color:white;
+text-decoration:none;
+border-radius:35px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#7549da;
+transform:translateY(-5px);
+}
+
+section{padding:90px 8%}
+
+.heading{
+font-size:45px;
+text-align:center;
+margin-bottom:45px;
+}
+
+.heading span{color:#c49aff}
+
+.intro{
+text-align:center;
+max-width:750px;
+margin:auto;
+line-height:1.9;
+color:#c6c1d5;
+font-size:18px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+}
+
+.photo{
+height:380px;
+border-radius:22px;
+overflow:hidden;
+position:relative;
+}
+
+.photo img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:transform .6s;
+}
+
+.photo:hover img{transform:scale(1.1)}
+
+.photo h3{
+position:absolute;
+bottom:25px;
+left:25px;
+font-size:25px;
+text-shadow:0 2px 10px #000;
+}
+
+.services{
+background:#131127;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px;
+}
+
+.card{
+padding:35px;
+border:1px solid #373052;
+background:#1a1731;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#bd94ff;
+}
+
+.card h3{
+font-size:23px;
+margin:18px 0;
+}
+
+.card p{
+color:#c2bad7;
+line-height:1.8;
+}
+
+.icon{font-size:40px}
+
+.video-section{text-align:center}
+
+.video-section video{
+width:100%;
+max-height:600px;
+object-fit:cover;
+border-radius:22px;
+background:#171329;
+}
+
+.video-note{
+margin-top:15px;
+color:#aaa2c0;
+}
+
+.portfolio{
+background:#131127;
+}
+
+.portfolio-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:20px;
+}
+
+.portfolio-grid img{
+width:100%;
+height:270px;
+object-fit:cover;
+border-radius:18px;
+transition:.4s;
+}
+
+.portfolio-grid img:hover{
+transform:scale(1.04);
+}
+
+.contact{text-align:center}
+
+.contact p{
+color:#c7bfd7;
+margin:20px 0 30px;
+}
+
+footer{
+text-align:center;
+padding:40px;
+background:#131127;
+color:#b9b2ce;
+}
+
+footer h2{
+color:#c9a7ff;
+margin-bottom:15px;
+}
+
+@media(max-width:800px){
+header{flex-wrap:wrap;gap:20px}
+nav{width:100%;display:flex;flex-wrap:wrap}
+nav a{margin:5px 10px}
+.gallery,.cards,.portfolio-grid{
+grid-template-columns:1fr;
+}
+.photo{height:280px}
+section{padding:65px 6%}
+.hero{min-height:75vh}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">AURORA STUDIO.</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#services">Services</a>
+<a href="#videos">Videos</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Explore The <span>Beauty</span> Of Creativity.</h1>
+
+<p>
+Welcome to Aurora Studio. A beautiful digital
+world full of creativity, imagination, stunning
+visuals and unforgettable experiences.
+</p>
+
+<a href="#gallery" class="btn">Explore Gallery →</a>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2 class="heading">Welcome To <span>Aurora</span></h2>
+
+<p class="intro">
+We believe every idea deserves a beautiful
+presentation. Discover amazing digital artwork,
+creative photography, modern designs and
+inspiring visual experiences.
+</p>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+<h2 class="heading">Beautiful <span>Gallery</span></h2>
+
+<div class="gallery">
+
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1000" alt="Beautiful landscape">
+<h3>Dreamy Nature</h3>
+</div>
+
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=1000" alt="Ocean">
+<h3>Ocean Dreams</h3>
+</div>
+
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000" alt="Mountain">
+<h3>Mountain Beauty</h3>
+</div>
+
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=1000" alt="Flowers">
+<h3>Beautiful Flowers</h3>
+</div>
+
+</div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+<h2 class="heading">Our <span>Creative World</span></h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="icon">🌸</div>
+<h3>Beautiful Photography</h3>
+<p>Explore amazing pictures and beautiful
+visual moments.</p>
+</div>
+
+<div class="card">
+<div class="icon">🎨</div>
+<h3>Creative Designs</h3>
+<p>Discover colorful, modern and unique
+digital artwork.</p>
+</div>
+
+<div class="card">
+<div class="icon">🎬</div>
+<h3>Video Experiences</h3>
+<p>Enjoy beautiful cinematic video
+experiences.</p>
+</div>
+
+<div class="card">
+<div class="icon">✨</div>
+<h3>Digital Art</h3>
+<p>Explore imagination through stunning
+digital creations.</p>
+</div>
+
+<div class="card">
+<div class="icon">🌍</div>
+<h3>Nature Collection</h3>
+<p>Discover beautiful places from around
+the world.</p>
+</div>
+
+<div class="card">
+<div class="icon">💎</div>
+<h3>Premium Gallery</h3>
+<p>A collection of stunning visual
+inspirations.</p>
+</div>
+
+</div>
+</section>
+
+<!-- VIDEO -->
+<section class="video-section" id="videos">
+<h2 class="heading">Amazing <span>Videos</span></h2>
+
+<video controls muted loop poster="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1200">
+<source src="https://videos.pexels.com/video-files/3129671/3129671-hd_1920_1080_25fps.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
+
+<p class="video-note">
+Enjoy beautiful cinematic visuals.
+</p>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio">
+<h2 class="heading">Our <span>Visual Collection</span></h2>
+
+<div class="portfolio-grid">
+
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900" alt="Nature">
+
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=900" alt="Lake">
+
+<img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900" alt="Night sky">
+
+<img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=900" alt="Mountains">
+
+<img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=900" alt="Desert">
+
+<img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900" alt="Forest">
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<h2 class="heading">Let's <span>Connect</span></h2>
+
+<p>Welcome to our beautiful creative world.</p>
+
+<a href="mailto:hello@example.com" class="btn">
+Contact Us →
+</a>
+</section>
+
+<footer>
+<h2>AURORA STUDIO.</h2>
+<p>Where Creativity Meets Beauty.</p>
+<br>
+<p>© 2026 Aurora Studio. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
